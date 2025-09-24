@@ -1,0 +1,13 @@
+equipment_id,name,type,model,serial_number,installation_date,last_service_date,service_interval_days,next_service_due,safety_class,operating_temperature_max,operating_pressure_max,location,status,criticality_level
+EQ001,Main Distillation Tower,distillation_column,DT-2500X,DT-2024-001,2020-03-15,2024-08-15,180,2025-02-11,A,450,25.5,Plant Area A,active,5
+EQ002,Feed Pump Primary,centrifugal_pump,CP-500H,CP-2023-045,2021-07-22,2024-09-10,90,2024-12-09,B,120,15.2,Pump House 1,active,4
+EQ003,Reactor Vessel Alpha,chemical_reactor,RV-1200L,RV-2019-012,2019-11-08,2024-07-25,120,2024-11-23,A,380,18.7,Reactor Bay 1,active,5
+EQ004,Cooling Water Pump,centrifugal_pump,CP-300M,CP-2022-078,2022-04-10,2024-09-05,60,2024-11-04,C,85,8.3,Cooling Tower,active,3
+EQ005,Steam Turbine Generator,steam_turbine,ST-5000K,ST-2018-003,2018-05-20,2024-08-20,365,2025-08-20,A,550,42.0,Power House,active,5
+EQ006,Compressor Unit Beta,rotary_compressor,RC-800P,RC-2021-056,2021-09-14,2024-09-01,90,2024-11-30,B,150,35.8,Compressor Station,active,4
+EQ007,Heat Exchanger Main,shell_tube_hx,HX-450T,HX-2020-089,2020-12-03,2024-08-30,120,2024-12-28,B,320,22.1,Heat Exchange Area,active,4
+EQ008,Boiler Feed Pump,multistage_pump,MP-750H,MP-2019-034,2019-08-17,2024-09-12,75,2024-11-26,A,180,28.5,Boiler Room,active,5
+EQ009,Filtration Unit Gamma,pressure_filter,PF-200C,PF-2023-067,2023-01-25,2024-09-08,90,2024-12-07,C,95,12.4,Filtration Bay,active,3
+EQ010,Mixing Tank Delta,agitated_tank,AT-1000M,AT-2022-023,2022-06-30,2024-08-28,120,2024-12-26,B,110,5.2,Mixing Area,active,3
+EQ011,Emergency Pump Backup,centrifugal_pump,CP-300S,CP-2023-091,2023-03-12,2024-09-15,60,2024-11-14,A,100,12.7,Emergency Station,active,4
+EQ012,Vacuum Pump System,liquid_ring_pump,VP-150L,VP-2021-045,2021-10-08,2024-08-22,90,2024-11-20,B,80,2.1,Vacuum Station,active,3

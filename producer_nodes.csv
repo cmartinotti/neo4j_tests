@@ -1,0 +1,21 @@
+producer_id,company_name,type,contact_email,phone,address,certification_level,established_year
+PROD001,Flowserve Corporation,equipment_manufacturer,info@flowserve.com,+1-972-443-6500,"5215 N O'Connor Blvd, Irving, TX 75039, USA",ISO 9001,1997
+PROD002,KSB Group,equipment_manufacturer,info@ksb.com,+49-6341-92-0,"Johann-Klein-Strasse 9, Frankenthal, Germany",ISO 9001,1871
+PROD003,Alfa Laval,equipment_manufacturer,info@alfalaval.com,+46-46-36-65-00,"Rudeboksvägen 1, Lund, Sweden",ISO 9001,1883
+PROD004,Siemens Energy,equipment_manufacturer,info.energy@siemens.com,+49-89-636-00,"Otto-Hahn-Ring 6, Munich, Germany",ISO 9001,2020
+PROD005,Atlas Copco,equipment_manufacturer,info@atlascopco.com,+46-8-743-8000,"Sickla Industriväg 19, Nacka, Sweden",ISO 9001,1873
+PROD006,APV Heat Exchangers,equipment_manufacturer,apv.info@spx.com,+45-43-20-30-00,"Platinvej 8, Silkeborg, Denmark",ISO 9001,1910
+PROD007,Sulzer Ltd,equipment_manufacturer,info@sulzer.com,+41-52-262-30-00,"Neuwiesenstrasse 15, Winterthur, Switzerland",ISO 9001,1834
+PROD008,Grundfos,equipment_manufacturer,grundfos@grundfos.com,+45-87-50-14-00,"Poul Due Jensens Vej 7, Bjerringbro, Denmark",ISO 9001,1945
+PROD009,BoltCorp Industries,component_supplier,sales@boltcorp.com,+1-713-555-0123,"1234 Industrial Blvd, Houston, TX 77001, USA",ISO 9001,1985
+PROD010,ValveTech Solutions,component_supplier,info@valvetech.com,+1-412-555-0198,"5678 Steel Way, Pittsburgh, PA 15201, USA",ASME B31.3,1978
+PROD011,Precision Gauges Inc,component_supplier,sales@precisiongauges.com,+1-216-555-0145,"9876 Instrument Ave, Cleveland, OH 44101, USA",NIST Traceable,1992
+PROD012,SealMaster Global,component_supplier,orders@sealmaster.com,+1-281-555-0167,"4321 Seal Dr, Pasadena, TX 77501, USA",API 682,1988
+PROD013,Industrial Pipes Ltd,component_supplier,sales@indpipes.com,+44-161-555-0134,"Unit 45 Industrial Estate, Manchester, UK",ASME B31.1,1965
+PROD014,TurboComponents AG,component_supplier,info@turbocomp.de,+49-211-555-0189,"Industriestrasse 123, Düsseldorf, Germany",ISO 9001,1975
+PROD015,MotoLink Couplings,component_supplier,sales@motolink.com,+1-630-555-0156,"7890 Coupling Ct, Aurora, IL 60502, USA",AGMA Standards,1982
+PROD016,TempSense Technologies,component_supplier,info@tempsense.com,+1-508-555-0142,"3456 Sensor Blvd, Worcester, MA 01601, USA",IEC 60751,1995
+PROD017,FlowControl Systems,component_supplier,orders@flowcontrol.com,+1-713-555-0173,"8765 Control Way, Houston, TX 77077, USA",ISA Standards,1987
+PROD018,Bearing Dynamics,component_supplier,sales@bearingdyn.com,+1-440-555-0191,"2345 Bearing St, Cleveland, OH 44115, USA",ISO 281,1971
+PROD019,GasketPro Manufacturing,component_supplier,info@gasketpro.com,+1-281-555-0168,"6543 Gasket Lane, Houston, TX 77079, USA",ASME B16.20,1979
+PROD020,SafetyFirst Valves,component_supplier,sales@safetyfirst.com,+1-713-555-0185,"1357 Safety Blvd, Houston, TX 77043, USA",ASME Sec VIII,1983

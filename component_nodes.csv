@@ -1,0 +1,26 @@
+component_id,name,type,specification,material,size,part_number,stock_quantity,min_stock_level,max_stock_level,unit_cost,last_inspection_date,replacement_frequency_days
+COMP001,M20 Hex Bolt,bolt,M20x80mm Grade 8.8,Stainless Steel 316,M20x80,HB-M20-80-316,150,25,200,12.50,2024-09-01,730
+COMP002,Ball Valve 2 inch,valve,2 inch 150 PSI,Stainless Steel 316,2 inch,BV-2-150-316,8,2,15,450.00,2024-08-25,1095
+COMP003,Pressure Gauge 0-50 PSI,gauge,0-50 PSI 1/4 NPT,Stainless Steel,4 inch dial,PG-50-4-SS,12,3,20,89.99,2024-09-10,365
+COMP004,Viton O-Ring 2-329,seal,AS568-329 Viton,Viton FKM,ID 166.69mm,OR-329-VIT,45,10,75,8.75,2024-08-30,180
+COMP005,Flanged Pipe 6 inch,pipe,6 inch Schedule 40,Carbon Steel A106,6 inch x 3m,FP-6-A106-3M,4,1,8,1250.00,2024-09-05,1825
+COMP006,Impeller Assembly,impeller,Closed Type 8 Vane,Stainless Steel 316,12 inch diameter,IMP-12-316-8V,3,1,5,2800.00,2024-08-15,545
+COMP007,Motor Coupling,coupling,Flexible Grid Type,Steel with Elastomer,Size 1070T,MC-1070T-FLEX,6,2,10,675.00,2024-09-02,1095
+COMP008,Temperature Sensor RTD,sensor,PT100 3-wire RTD,Stainless Steel 316,1/4 inch x 6 inch,RTD-PT100-6-316,15,5,25,125.00,2024-08-28,365
+COMP009,Control Valve Actuator,actuator,Pneumatic Spring Return,Aluminum Body,3 inch stroke,CVA-PNEU-3-AL,4,1,6,1950.00,2024-09-08,730
+COMP010,Bearing Deep Groove,bearing,Deep Groove Ball Bearing,Chrome Steel,ID 50mm OD 110mm,BRG-6210-2RS,8,2,15,45.50,2024-09-12,545
+COMP011,Gasket PTFE Full Face,gasket,PTFE Full Face 150#,PTFE,6 inch 150#,GAS-PTFE-6-150,25,5,40,35.75,2024-09-01,365
+COMP012,Safety Relief Valve,safety_valve,Set @ 250 PSI,Stainless Steel 316,1 inch NPT,SRV-250-1-316,3,1,5,890.00,2024-08-20,365
+COMP013,M16 Hex Bolt,bolt,M16x60mm Grade 8.8,Stainless Steel 316,M16x60,HB-M16-60-316,200,40,300,8.25,2024-09-01,730
+COMP014,Ball Valve 1 inch,valve,1 inch 150 PSI,Stainless Steel 316,1 inch,BV-1-150-316,12,3,20,285.00,2024-08-25,1095
+COMP015,Pipe Flange 4 inch,flange,4 inch Weld Neck 150#,Carbon Steel A105,4 inch 150#,FL-WN-4-150-A105,8,2,12,125.00,2024-09-03,1825
+COMP016,Shaft Seal Mechanical,seal,Mechanical Face Seal,Silicon Carbide,2 inch shaft,MS-SIC-2-VITON,6,2,10,425.00,2024-08-18,365
+COMP017,Pressure Switch,switch,10-150 PSI SPDT,Stainless Steel,1/4 NPT,PS-150-SPDT-SS,10,3,18,195.00,2024-09-07,545
+COMP018,Filter Element,filter,5 Micron Pleated,Polyester Media,20 inch x 4.5 inch,FE-5MIC-20-45,20,8,35,42.50,2024-08-22,90
+COMP019,Expansion Joint,expansion_joint,PTFE Lined Metal,PTFE/SS316,6 inch,EJ-PTFE-6-316,2,1,4,1850.00,2024-09-05,1095
+COMP020,Level Transmitter,transmitter,4-20mA Ultrasonic,Aluminum Housing,0-10m range,LT-US-10M-4MA,5,2,8,750.00,2024-08-27,730
+COMP021,M12 Hex Bolt,bolt,M12x40mm Grade 8.8,Stainless Steel 316,M12x40,HB-M12-40-316,300,60,450,4.75,2024-09-01,730
+COMP022,Gate Valve 3 inch,valve,3 inch 300 PSI,Cast Steel,3 inch,GV-3-300-CS,4,1,6,1250.00,2024-08-30,1095
+COMP023,Thermowell,thermowell,Straight 4 inch,Stainless Steel 316,1/2 NPT,TW-STR-4-316,8,2,12,165.00,2024-09-04,1095
+COMP024,Coupling Half,coupling,Taper Lock Bushing,Steel,50mm bore,CH-TL-50-STL,12,3,18,95.00,2024-09-06,1095
+COMP025,Pressure Transmitter,transmitter,4-20mA Smart,Stainless Steel 316,0-500 PSI,PT-SMART-500-316,6,2,10,1150.00,2024-08-26,730
